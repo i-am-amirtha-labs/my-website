@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List & Media</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f9f9f9;
+        }
+        h2 {
+            color: #333;
+        }
+        table {
+            width: 60%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .media-section {
+            margin-top: 20px;
+        }
+        img, video {
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Simple Shopping List in Table Format -->
+    <h2>My Shopping List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>S.No</th>
+                <th>Item Name</th>
+                <th>Quantity</th>
+                <th>Approx. Price (?)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Rice (Ponni)</td>
+                <td>5 kg</td>
+                <td>300</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Milk</td>
+                <td>1 Liter</td>
+                <td>50</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Apples</td>
+                <td>1 kg</td>
+                <td>180</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Sunflower Oil</td>
+                <td>1 Liter</td>
+                <td>140</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 2. Flower Image -->
+    <div class="media-section">
+        <h2>Flower Image</h2>
+        <img src="https://t4.ftcdn.net/jpg/14/48/64/05/360_F_1448640558_IbmCKTlZeFUB8ic0uSPMYhw4HnscyEv3.jpg" alt="Beautiful Flower" width="400">
+    </div>
+
+    <!-- 3. Sunrise Video -->
+    <div class="media-section">
+        <h2>Sunrise Video</h2>
+        <video width="500" controls autoplay muted loop>
+            <source src="https://www.pexels.com/download/video/18381569/" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+</body>
+</html>
